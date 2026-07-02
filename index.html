@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AURA Digital is an elite, international growth marketing agency generating over $150M in client sales. We engineer high-ROI campaigns, SEO systems, and custom web applications.">
+  <meta name="keywords" content="digital marketing agency, growth marketing, search engine optimization, paid social ads, conversion API, web development, web systems branding, ROI optimization">
+  <meta name="author" content="AURA Digital Agency">
+  <meta name="robots" content="index, follow">
+  
+  <title>AURA Digital | Elite Growth Marketing & Technical Agency</title>
+  
+  <!-- Open Graph / Facebook Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aura.agency/">
+  <meta property="og:title" content="AURA Digital | Elite Growth Marketing & Technical Agency">
+  <meta property="og:description" content="Scale your business with AURA Digital. We build high-ROI paid traffic networks, enterprise-grade SEO, and custom high-performance web systems.">
+  <meta property="og:image" content="https://aura.agency/assets/og-cover-aura.jpg">
+  <meta property="og:site_name" content="AURA Digital">
+  
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AURA Digital | Elite Growth Marketing & Technical Agency">
+  <meta name="twitter:description" content="Scale your business with AURA Digital. We build high-ROI paid traffic networks, enterprise-grade SEO, and custom high-performance web systems.">
+  <meta name="twitter:image" content="https://aura.agency/assets/og-cover-aura.jpg">
+  <meta name="twitter:creator" content="@AuraGrowth">
+  
+  <!-- Preloads & CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Structured Schema Markup (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "AURA Digital Agency",
+      "image": "https://aura.agency/assets/logo.png",
+      "@id": "https://aura.agency/#agency",
+      "url": "https://aura.agency/",
+      "telephone": "+1-800-555-AURA",
+      "priceRange": "$$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "85 Broad Street, Floor 28",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10004",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.7042,
+        "longitude": -74.0110
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/aura-digital",
+        "https://twitter.com/AuraGrowth"
+      ]
+    }
+  </script>
+</head>
+<body class="loading">
+
+  <!-- 1. Interactive Loader Overlay -->
+  <div id="loader" role="dialog" aria-modal="true" aria-label="Loading AURA Digital">
+    <div class="loader-logo-wrapper">
+      <div class="loader-glow"></div>
+      <svg class="loader-svg" viewBox="0 0 100 100">
+        <defs>
+          <linearGradient id="loader-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8b5cf6" />
+            <stop offset="100%" stop-color="#3b82f6" />
+          </linearGradient>
+        </defs>
+        <path class="loader-path" d="M 50 15 L 85 75 L 15 75 Z M 50 40 L 70 75 L 30 75 Z" />
+      </svg>
+    </div>
+    <div class="loader-text">AURA</div>
+  </div>
+
+  <!-- 2. Interactive Background Elements -->
+  <div id="bg-layer-container">
+    <canvas id="particles-canvas"></canvas>
+    <div class="glowing-blob blob-purple"></div>
+    <div class="glowing-blob blob-blue"></div>
+    <div class="glowing-blob blob-pink"></div>
+  </div>
+
+  <!-- 3. Custom Cursor Follower -->
+  <div class="cursor-dot" id="js-cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="js-cursor-ring" aria-hidden="true"></div>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- 4. Sticky Header Navigation -->
+  <header id="main-header">
+    <div class="nav-backdrop"></div>
+    <div class="nav-container">
+      <div class="logo" id="logo-brand" tabindex="0" role="link" aria-label="AURA Digital Home">
+        <svg class="logo-icon-svg" viewBox="0 0 100 100">
+          <defs>
+            <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8b5cf6" />
+              <stop offset="100%" stop-color="#3b82f6" />
+            </linearGradient>
+          </defs>
+          <path d="M 50 15 L 85 75 L 15 75 Z M 50 40 L 70 75 L 30 75 Z" />
+        </svg>
+        <span>AURA</span>
+      </div>
+      
+      <button id="theme-toggle-btn" class="theme-toggle" aria-label="Toggle theme">
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+
+      <button class="nav-toggle" id="menu-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-icon"></span>
+      </button>
+      
+      <nav id="primary-nav">
+        <ul class="nav-menu" id="nav-links-wrapper">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#statistics" class="nav-link">Impact</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#blog" class="nav-link">Insights</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 5. Full Screen Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-wrapper">
+        <div class="hero-content reveal reveal-left">
+          <div class="section-badge">✨ Tomorrow's Growth, Built Today</div>
+          <h1 class="hero-heading">
+            Scale Beyond Boundaries with <br>
+            <span class="gradient-text typing-wrapper">
+              <span id="typing-target"></span><span class="typing-cursor" aria-hidden="true">|</span>
+            </span>
+          </h1>
+          <p class="hero-subheading">
+            We are AURA—an elite digital growth agency engineering custom customer acquisition funnels, semantic search domination, and data analytics architectures.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary" role="button">Scale Your Business</a>
+            <a href="#portfolio" class="btn btn-secondary" role="button">View Our Work</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual reveal reveal-scale" aria-hidden="true">
+          <div class="hero-floating-ring ring-1"></div>
+          <div class="hero-floating-ring ring-2"></div>
+          <div class="hero-showcase-card hero-card-1">
+            <div class="hero-card-title">Attributed ROI</div>
+            <div class="hero-card-value">+380%</div>
+            <div class="hero-card-desc">Average client growth scale</div>
+          </div>
+          <div class="hero-showcase-card hero-card-2">
+            <div class="hero-card-title">Client Revenue</div>
+            <div class="hero-card-value">$150M+</div>
+            <div class="hero-card-desc">Tracked corporate conversions</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Trusted Clients Logo Grid (Rendered dynamically) -->
+      <div class="hero-clients reveal reveal-up">
+        <div class="hero-clients-title">Trusted By Leading Corporate Networks</div>
+        <div class="marquee-track-wrapper">
+          <div class="marquee-track" id="clients-logos-grid">
+            <!-- Client SVGs injected dynamically by JS -->
+          </div>
+        </div>
+      </div>
+      
+      <!-- Scroll down indicator -->
+      <div class="hero-scroll-indicator" id="js-scroll-indicator" tabindex="0" role="link" aria-label="Scroll down to services">
+        <span class="scroll-indicator-text">Discover More</span>
+        <div class="mouse-outline">
+          <span class="mouse-wheel-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Services Section (8 cards) -->
+    <section class="services-section" id="services">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Our Expertise</div>
+        <h2>Engineered Growth Channels</h2>
+        <p>Dynamic digital frameworks designed to capture market value, maximize ROI, and guarantee scale.</p>
+      </div>
+      
+      <div class="services-grid" id="services-grid">
+        <!-- 8 service cards injected dynamically -->
+      </div>
+    </section>
+
+    <!-- 7. About Section (Timeline & Values) -->
+    <section class="about-section" id="about">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Who We Are</div>
+        <h2>Shaping the Future of scale</h2>
+        <p>AURA was founded to bridge the gap between creative storytelling and hard engineering analytics.</p>
+      </div>
+      
+      <div class="about-container">
+        <div class="about-narrative reveal reveal-left">
+          <p class="about-intro-text">
+            We reject the typical agency model of selling clicks and impressions. We operate as growth partners, optimizing every touchpoint from technical page architectures to offline conversion server pipelines.
+          </p>
+          <div class="about-value-cards">
+            <div class="about-value-card">
+              <div class="value-icon">🎯</div>
+              <div class="value-title">Our Mission</div>
+              <p class="value-desc">Build transparent growth engines using strict data attributions and premium creative systems.</p>
+            </div>
+            <div class="about-value-card">
+              <div class="value-icon">👁️</div>
+              <div class="value-title">Our Vision</div>
+              <p class="value-desc">Establish AURA as the global benchmark for technical, high-performance customer acquisition.</p>
+            </div>
+          </div>
+          <div class="about-skills-wrapper" id="skills-progress-container">
+            <!-- Skill bars will be rendered dynamically by JS -->
+          </div>
+        </div>
+        
+        <!-- Timeline Milestones -->
+        <div class="about-timeline-wrapper reveal reveal-right" id="timeline-milestones-wrapper">
+          <!-- Milestones injected dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Portfolio Section (Category Filtering) -->
+    <section class="portfolio-section" id="portfolio">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Case Studies</div>
+        <h2>Our Impact Showcase</h2>
+        <p>Explore real campaigns where our engineering-centric approach unlocked exponential corporate value.</p>
+      </div>
+      
+      <div class="portfolio-wrapper">
+        <!-- Before/After Slider Showcase -->
+        <div class="before-after-slider-container reveal reveal-up">
+          <div class="before-after-header">
+            <h3 class="ba-title">Campaign Efficiency Optimizer</h3>
+            <p class="ba-desc">Drag the handle to compare standard search setups vs AURA custom engineering.</p>
+          </div>
+          <div class="before-after-slider" id="before-after-slider" tabindex="0" role="slider" aria-label="Before and after optimization chart comparison" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+            <!-- Before Layer (Standard setups) -->
+            <div class="slider-layer layer-before">
+              <div class="layer-content">
+                <div class="chart-mockup before-chart">
+                  <div class="chart-title">Standard Search Ads</div>
+                  <div class="chart-value">$42.50 <span class="chart-label">Avg CPA</span></div>
+                  <div class="chart-visual-lines">
+                    <span class="bar-fill" style="height: 40%"></span>
+                    <span class="bar-fill" style="height: 35%"></span>
+                    <span class="bar-fill" style="height: 50%"></span>
+                    <span class="bar-fill" style="height: 45%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- After Layer (AURA engineering) -->
+            <div class="slider-layer layer-after" id="after-layer-mask">
+              <div class="layer-content">
+                <div class="chart-mockup after-chart">
+                  <div class="chart-title">AURA Optimized</div>
+                  <div class="chart-value">$18.20 <span class="chart-label">Avg CPA (-57%)</span></div>
+                  <div class="chart-visual-lines">
+                    <span class="bar-fill" style="height: 80%"></span>
+                    <span class="bar-fill" style="height: 75%"></span>
+                    <span class="bar-fill" style="height: 95%"></span>
+                    <span class="bar-fill" style="height: 90%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Drag Handle -->
+            <div class="slider-handle" id="slider-handle">
+              <div class="handle-line"></div>
+              <div class="handle-button" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="8 5 3 10 8 15"></polyline>
+                  <polyline points="16 5 21 10 16 15"></polyline>
+                </svg>
+              </div>
+              <div class="handle-line"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter Tabs -->
+        <nav class="portfolio-filters reveal reveal-up" role="tablist" aria-label="Portfolio filters">
+          <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true" tabindex="0">All Work</button>
+          <button class="filter-tab" data-filter="SEO" role="tab" aria-selected="false" tabindex="-1">SEO</button>
+          <button class="filter-tab" data-filter="Ads" role="tab" aria-selected="false" tabindex="-1">Ads</button>
+          <button class="filter-tab" data-filter="Branding" role="tab" aria-selected="false" tabindex="-1">Branding</button>
+          <button class="filter-tab" data-filter="Websites" role="tab" aria-selected="false" tabindex="-1">Websites</button>
+          <button class="filter-tab" data-filter="Social Media" role="tab" aria-selected="false" tabindex="-1">Social Media</button>
+        </nav>
+        
+        <!-- Portfolio Cards Grid -->
+        <div class="portfolio-grid" id="portfolio-grid" role="region" aria-live="polite">
+          <!-- Injected dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Statistics Section (Intersection count-up) -->
+    <section class="statistics-section" id="statistics">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Proof in Numbers</div>
+        <h2>Performance Benchmarks</h2>
+        <p>A mathematical view of the tracked growth and revenue generated for our active clients.</p>
+      </div>
+      
+      <div class="stats-grid" id="stats-grid">
+        <!-- 7 statistics cards injected dynamically -->
+      </div>
+    </section>
+
+    <!-- 10. Testimonials Section (Infinite Slider) -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Partner Feedback</div>
+        <h2>What Corporate Leaders Say</h2>
+        <p>Read detailed critiques from executives who partnered with AURA to scale their digital channels.</p>
+      </div>
+      
+      <div class="testimonials-slider-container reveal reveal-scale">
+        <button class="slider-control-btn slider-btn-prev" id="slide-prev" aria-label="Previous testimonial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        
+        <div class="testimonials-viewport">
+          <div class="testimonials-track" id="testimonials-track">
+            <!-- Testimonials injected dynamically -->
+          </div>
+        </div>
+        
+        <button class="slider-control-btn slider-btn-next" id="slide-next" aria-label="Next testimonial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+        
+        <div class="slider-dots" id="slider-dots-wrapper">
+          <!-- Slide indicators injected dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ROI Calculator Section -->
+    <section class="roi-calculator-section" id="roi-calculator-container">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">ROI Estimator</div>
+        <h2>Project Your Scaling Revenue</h2>
+        <p>Input your budget parameters below to estimate AURA's projected campaign metrics and return on investment.</p>
+      </div>
+      
+      <div class="roi-calc-wrapper reveal reveal-scale">
+        <div class="roi-calculator-card">
+          <div class="calc-inputs-col">
+            <div class="calc-input-group">
+              <label for="calc-spend" class="calc-label">Monthly Ad Spend ($)</label>
+              <input type="range" id="calc-spend" min="2000" max="100000" step="1000" value="10000">
+              <div class="range-display-row">
+                <span>$2,000</span>
+                <span class="range-value-highlight" id="spend-val-text">$10,000</span>
+                <span>$100,000</span>
+              </div>
+            </div>
+            
+            <div class="calc-input-group">
+              <label for="calc-cov" class="calc-label">Average Order Value ($)</label>
+              <input type="range" id="calc-cov" min="10" max="1000" step="5" value="150">
+              <div class="range-display-row">
+                <span>$10</span>
+                <span class="range-value-highlight" id="cov-val-text">$150</span>
+                <span>$1,000</span>
+              </div>
+            </div>
+            
+            <div class="calc-input-group">
+              <label for="calc-mode" class="calc-label">Industry Conversion Mode</label>
+              <select id="calc-mode" class="calc-select" aria-label="Select industry conversion profile">
+                <option value="ecommerce">E-commerce / Retail (High volume)</option>
+                <option value="saas">B2B SaaS / Leads (High value)</option>
+                <option value="fintech">FinTech / Apps (Medium volume)</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="calc-results-col">
+            <div class="calc-results-title">AURA Estimated Projections</div>
+            <div class="calc-results-grid">
+              <div class="calc-result-card">
+                <span class="calc-result-label">Projected Conversions</span>
+                <span class="calc-result-number" id="calc-res-conversions">0</span>
+              </div>
+              <div class="calc-result-card">
+                <span class="calc-result-label">Gross Revenue Increase</span>
+                <span class="calc-result-number" id="calc-res-revenue">$0</span>
+              </div>
+              <div class="calc-result-card">
+                <span class="calc-result-label">Net Campaign ROI</span>
+                <span class="calc-result-number" id="calc-res-roi">0%</span>
+              </div>
+            </div>
+            <div class="calc-cta-text">
+              Based on our average client performance index. Actual results scale dynamically.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Pricing Section (Monthly/Yearly Switch) -->
+    <section class="pricing-section" id="pricing">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Pricing Architecture</div>
+        <h2>Scalable Growth Investments</h2>
+        <p>Select the investment tier optimized for your organization's budget and scaling objectives.</p>
+      </div>
+      
+      <div class="pricing-wrapper">
+        <div class="pricing-toggle-container reveal reveal-up">
+          <span class="pricing-discount-tag">🔥 Save 20% on Annual Cycles</span>
+          <div class="pricing-switch-wrapper">
+            <div class="pricing-switch-slider" id="pricing-slider-bg"></div>
+            <button class="pricing-switch-btn active" id="toggle-monthly">Monthly</button>
+            <button class="pricing-switch-btn" id="toggle-yearly">Yearly</button>
+          </div>
+        </div>
+        
+        <div class="pricing-grid" id="pricing-grid">
+          <!-- Injected dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Blog insights Section -->
+    <section class="blog-section" id="blog">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Our Viewpoints</div>
+        <h2>The Growth Ledger</h2>
+        <p>Deep dives into technical marketing, cookieless attribution, and paid customer acquisition channels.</p>
+      </div>
+      
+      <div class="blog-grid" id="blog-grid">
+        <!-- Injected dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- 13. FAQ Accordion Section -->
+    <section class="faq-section" id="faq">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">FAQ</div>
+        <h2>Frequently Answered Questions</h2>
+        <p>Answering common operational queries regarding attributions, contract terms, and integration timelines.</p>
+      </div>
+      
+      <div class="faq-wrapper" id="faq-wrapper">
+        <!-- FAQ items injected dynamically -->
+      </div>
+    </section>
+
+    <!-- 14. Contact Section (Form, Floating labels, Map placeholder, success overlay) -->
+    <section class="contact-section" id="contact">
+      <div class="section-header reveal reveal-up">
+        <div class="section-badge">Initiate Growth</div>
+        <h2>Partner with AURA</h2>
+        <p>Book a technical diagnostic session with our consulting team to analyze your growth channels.</p>
+      </div>
+      
+      <div class="contact-container">
+        <!-- Left details column -->
+        <div class="contact-info-col reveal reveal-left">
+          <div class="contact-details-grid" id="contact-details-grid">
+            <!-- Contact cards injected dynamically -->
+          </div>
+          
+          <div class="contact-map-wrapper">
+            <div class="contact-map-mock">
+              <!-- Grid lines decorative elements -->
+              <svg style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; opacity: 0.1;" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+                    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="white" stroke-width="0.5"/>
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+              </svg>
+              <div class="map-glow-pin"></div>
+              <div class="map-label">AURA NYC Head Office</div>
+              <div class="map-coords">40.7042° N, 74.0110° W</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Right form column -->
+        <div class="contact-form-card reveal reveal-right" id="form-container-card">
+          <!-- Glassmorphic Success Overlay -->
+          <div class="contact-success-overlay" id="success-overlay">
+            <div class="success-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="success-title">Message Received</h3>
+            <p class="success-message" id="success-msg-text">
+              Thank you! Our growth executives will contact you within 4 business hours to lock in your calendar.
+            </p>
+          </div>
+          
+          <!-- Contact Form -->
+          <form class="contact-form" id="consultation-form" novalidate>
+            <div class="form-input-group">
+              <input type="text" id="form-name" class="form-input" placeholder=" " required autocomplete="name">
+              <label for="form-name" class="form-label">Full Name</label>
+            </div>
+            
+            <div class="form-input-group">
+              <input type="email" id="form-email" class="form-input" placeholder=" " required autocomplete="email">
+              <label for="form-email" class="form-label">Corporate Email</label>
+            </div>
+            
+            <div class="form-input-group">
+              <input type="text" id="form-subject" class="form-input" placeholder=" " required autocomplete="off">
+              <label for="form-subject" class="form-label">Organization URL / Subject</label>
+            </div>
+            
+            <div class="form-input-group">
+              <textarea id="form-message" class="form-input" placeholder=" " required autocomplete="off"></textarea>
+              <label for="form-message" class="form-label">Describe your scale bottlenecks</label>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" id="form-submit-btn">Request Diagnostic</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo">
+          <svg class="logo-icon-svg" viewBox="0 0 100 100">
+            <path d="M 50 15 L 85 75 L 15 75 Z M 50 40 L 70 75 L 30 75 Z" />
+          </svg>
+          <span>AURA</span>
+        </div>
+        <p class="footer-desc">
+          An elite, technology-first growth marketing agency engineering predictive revenue systems for international brands.
+        </p>
+        <div class="footer-socials">
+          <a href="https://linkedin.com/" class="social-circle-btn" target="_blank" aria-label="LinkedIn Profile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://twitter.com/" class="social-circle-btn" target="_blank" aria-label="Twitter Profile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links-list">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#services" class="footer-link">Services</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#portfolio" class="footer-link">Portfolio</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links-list">
+          <li><a href="#services" class="footer-link">Search Engine Optimization</a></li>
+          <li><a href="#services" class="footer-link">Paid Advertising</a></li>
+          <li><a href="#services" class="footer-link">Branding Systems</a></li>
+          <li><a href="#services" class="footer-link">Web Engineering</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <div class="footer-col-title">Office</div>
+        <ul class="footer-links-list">
+          <li class="footer-link">85 Broad Street</li>
+          <li class="footer-link">Floor 28, Executive Suite</li>
+          <li class="footer-link">New York, NY 10004</li>
+          <li class="footer-link">partners@aura.agency</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-copy">&copy; 2026 AURA Digital Agency. All rights reserved.</div>
+      <div class="footer-legal-links">
+        <a href="#privacy" class="footer-legal-link">Privacy Policy</a>
+        <a href="#terms" class="footer-legal-link">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 16. Back to Top Button -->
+  <button id="back-to-top" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Javascript Main Module -->
+  <script type="module" src="app.js" defer></script>
+</body>
+</html>
